@@ -33,7 +33,7 @@ def load_to_supabase():
         values = [
             (
                 f"('{r['time']}', "
-                f"{r.get('temperature_c', 'NULL')}, "
+                f"{r.get('temperature_C', 'NULL')}, "
                 f"{r.get('humidity_percent', 'NULL')}, "
                 f"{r.get('wind_speed_kmph', 'NULL')}, "
                 f"'{r.get('city', 'Hyderabad')}', "
